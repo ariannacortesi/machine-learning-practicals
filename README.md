@@ -1,6 +1,6 @@
 # Machine Learning Practicals
 
-A collection of university Python exercises covering data visualisation, image feature extraction, classification metrics, feature ranking and linear discriminants. The notebooks preserve the original academic implementations, with targeted reliability fixes and concise English documentation.
+A collection of university Python exercises covering data visualisation, image feature extraction, classification metrics, feature ranking, dimensionality reduction and linear discriminants. The notebooks preserve the original academic implementations, with targeted reliability fixes and concise English documentation.
 
 ## Exercises
 
@@ -10,9 +10,10 @@ A collection of university Python exercises covering data visualisation, image f
 | PL2 | Fruit feature extraction | [fruits.ipynb](02-fruit-feature-extraction/fruits.ipynb) | Segmentation, colour, circularity, candidate reflections and texture |
 | PL3 | Classification metrics | [evaluationmetrics.ipynb](03-classification-metrics/evaluationmetrics.ipynb) | Binary and multiclass confusion matrices and explicit metric calculations |
 | PL4 | Kruskal-Wallis and ROC | [kruskalwallis_roc.ipynb](04-kruskal-wallis-and-roc/kruskalwallis_roc.ipynb) | Violin plots, explicit Kruskal-Wallis ranking, correlation matrix and ROC/AUC ranking |
+| PL5 | PCA and LDA | [pca_lda.ipynb](05-pca-and-lda/pca_lda.ipynb) | Explicit PCA and LDA on two 2-D datasets; scikit-learn PCA with Kaiser and Scree tests |
 | PL6 | Linear discriminants | [week5.ipynb](06-linear-discriminants/week5.ipynb) | Euclidean, Mahalanobis and Fisher discriminants |
 
-Numbers follow the original practical labels. PL5 is not included. Folder READMEs describe each exercise's inputs and limitations.
+Numbers follow the original practical labels. Folder READMEs describe each exercise's inputs and limitations.
 
 ## Setup
 
@@ -48,13 +49,13 @@ Open a notebook inside its exercise folder, select the environment's Python kern
 
 ## Data and publication
 
-The review package includes the originally supplied Iris CSV, 73 fruit JPEGs and cork-stopper workbook (one copy in each of PL4 and PL6). Their bytes and names are preserved. Dataset redistribution terms and original course-material licences were not supplied; inclusion in this review package does not establish permission for public redistribution. Confirm permission before uploading those inputs to a public repository. If permission is unavailable, keep the inputs private and document an authorised acquisition route. Notebooks may also contain data-derived plots and values; review those before public publication.
+The review package includes the originally supplied Iris CSV, 73 fruit JPEGs, two PL5 MATLAB datasets and cork-stopper workbook (one copy in each of PL4, PL5 and PL6). Their bytes and names are preserved. Dataset redistribution terms and original course-material licences were not supplied; inclusion in this review package does not establish permission for public redistribution. Confirm permission before uploading those inputs to a public repository. If permission is unavailable, keep the inputs private and document an authorised acquisition route. Notebooks may also contain data-derived plots and values; review those before public publication.
 
 The assignment PDFs and unused image exports are not included. No licence for third-party data or course materials is asserted.
 
 ## Results and limits
 
-PL2 is exploratory feature analysis, not a trained fruit classifier. PL3 evaluates fixed classification rules. PL4 ranks single features on the full data set without training a classifier. In PL6, Euclidean and Mahalanobis results use fitting data, while Fisher has a held-out test split. These exercises demonstrate course concepts rather than production systems.
+PL2 is exploratory feature analysis, not a trained fruit classifier. PL3 evaluates fixed classification rules. PL4 ranks single features on the full data set without training a classifier. PL5 compares projections on the data used to compute them. In PL6, Euclidean and Mahalanobis results use fitting data, while Fisher has a held-out test split. These exercises demonstrate course concepts rather than production systems.
 
 Original saved outputs and execution counts are retained for PL1, PL2, PL3 and PL6. They may contain historical installation logs, warnings, labels or example values that differ from the corrected source. Execution was validated separately. Run all cells and save locally to refresh outputs before publishing.
 

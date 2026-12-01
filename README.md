@@ -1,6 +1,6 @@
 # Machine Learning Practicals
 
-A collection of university Python exercises covering data visualisation, image feature extraction, classification metrics, feature ranking, dimensionality reduction, linear discriminants, Bayes classification and k-nearest neighbours. The notebooks preserve the original academic implementations, with targeted reliability fixes and concise English documentation.
+A collection of university Python exercises covering data visualisation, image feature extraction, classification metrics, feature ranking, dimensionality reduction, linear discriminants, Bayes classification, k-nearest neighbours and support vector machines. The notebooks preserve the original academic implementations, with targeted reliability fixes and concise English documentation.
 
 ## Exercises
 
@@ -14,6 +14,7 @@ A collection of university Python exercises covering data visualisation, image f
 | PL6 | Linear discriminants | [week5.ipynb](06-linear-discriminants/week5.ipynb) | Euclidean, Mahalanobis and Fisher discriminants |
 | PL7 | Bayes classifier | [bayes_classifier.ipynb](07-bayes-classifier/bayes_classifier.ipynb) | Gaussian Bayes classifiers for two and three classes, quadratic boundary and training error |
 | PL8 | k-nearest neighbours | [knn.ipynb](08-knn/knn.ipynb) | kNN from scratch, comparison with scikit-learn and choice of k over repeated splits |
+| PL9 | Support vector machines | [svm.ipynb](09-svm/svm.ipynb) | Hard-margin linear SVM with simplified SMO, margin, support vectors and comparison with scikit-learn |
 
 Numbers follow the original practical labels. Folder READMEs describe each exercise's inputs and limitations.
 
@@ -57,7 +58,7 @@ The assignment PDFs and unused image exports are not included. No licence for th
 
 ## Results and limits
 
-PL2 is exploratory feature analysis, not a trained fruit classifier. PL3 evaluates fixed classification rules. PL4 ranks single features on the full data set without training a classifier. PL5 compares projections on the data used to compute them. In PL6, Euclidean and Mahalanobis results use fitting data, while Fisher has a held-out test split. PL7 reports training errors only. PL8 uses hold-out test errors, but the same splits are used to choose k. These exercises demonstrate course concepts rather than production systems.
+PL2 is exploratory feature analysis, not a trained fruit classifier. PL3 evaluates fixed classification rules. PL4 ranks single features on the full data set without training a classifier. PL5 compares projections on the data used to compute them. In PL6, Euclidean and Mahalanobis results use fitting data, while Fisher has a held-out test split. PL7 reports training errors only. PL8 uses hold-out test errors, but the same splits are used to choose k. PL9 fits a small separable example without estimating a test error. These exercises demonstrate course concepts rather than production systems.
 
 Original saved outputs and execution counts are retained for PL1, PL2, PL3 and PL6. They may contain historical installation logs, warnings, labels or example values that differ from the corrected source. Execution was validated separately. Run all cells and save locally to refresh outputs before publishing.
 
